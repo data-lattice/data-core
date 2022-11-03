@@ -9,3 +9,4 @@ createRoot(document.getElementById("root")!).render(
   </BrowserRouter>
 );
 // revisit later
+// minor wording

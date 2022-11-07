@@ -9,3 +9,4 @@ def read_csv(path):
 
 def write_parquet(df, path):
     df.to_parquet(path, index=False)
+# off-by-one, fixed

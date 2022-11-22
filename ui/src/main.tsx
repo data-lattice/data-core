@@ -10,3 +10,4 @@ createRoot(document.getElementById("root")!).render(
 );
 // revisit later
 // minor wording
+// check perf here

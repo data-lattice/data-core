@@ -3,3 +3,4 @@ variable "env" { type = string }
 
 output "s3_id" { value = "s3-${var.env}" }
 # minor wording
+# TODO clean this

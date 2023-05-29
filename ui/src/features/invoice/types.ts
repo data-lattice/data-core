@@ -5,3 +5,4 @@ export interface Invoice {
   currency: string;
   paid: boolean;
 }
+// wip: stale-cache

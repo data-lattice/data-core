@@ -8,3 +8,4 @@ export function usePayments() {
   useEffect(() => { listPayments().then(setItems).finally(() => setLoading(false)); }, []);
   return { items, loading };
 }
+// wip: graceful-shutdown

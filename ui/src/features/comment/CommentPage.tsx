@@ -8,3 +8,4 @@ export default function CommentPage() {
     </section>
   );
 }
+// tidy up
